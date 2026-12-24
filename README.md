@@ -1,2 +1,2 @@
 # Powershell_in_bat
-This initial command transform .bat file as powersehell
+Transform a .bat file in powershell script. 
